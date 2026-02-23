@@ -1,0 +1,75 @@
+Core Concepts
+
+What is Virtual DOM?
+
+How reconciliation works?
+
+Why keys are important in lists?
+
+Difference between controlled & uncontrolled components?
+
+How React batching works?
+
+What causes re-render?
+
+Hooks Deep Questions
+
+Explain useEffect lifecycle clearly.
+
+What is stale closure?
+
+Why dependency array matters?
+
+Difference between useMemo and useCallback?
+
+When NOT to use useMemo?
+
+How to prevent infinite re-renders?
+
+Architecture Questions
+
+How do you structure large React apps?
+
+How do you implement reusable components?
+
+How do you handle global state?
+
+Redux vs Context?
+
+How do you implement role-based routing?
+
+Performance Questions
+
+How to optimize slow React app?
+
+Why React.memo?
+
+What is code splitting?
+
+How to analyze performance?
+
+State Management
+
+From Redux (Redux Toolkit)
+
+What is slice?
+
+What is thunk?
+
+How async works in Redux?
+
+Why immutable updates matter?
+
+Framework-Level
+
+From Next.js
+
+SSR vs CSR?
+
+Static generation?
+
+API routes?
+
+Why Next.js over React?
+
+If you can answer these confidently → You’re job ready.
